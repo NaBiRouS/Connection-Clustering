@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "points_20250412_153127.npy",
+    "optimal_k": 4,
+    "standard_time": 0.11429643630981445,
+    "our_time": 0.009999752044677734,
+    "elbow_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_153127_elbow.png",
+    "convergence_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_153127_convergence.png",
+    "cluster_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_153127_clusters.png",
+    "connections_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_153127_connections.png"
+  },
+  {
+    "filename": "points_20250412_155155.npy",
+    "optimal_k": 3,
+    "standard_time": 0.18786120414733887,
+    "our_time": 0.013571977615356445,
+    "elbow_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_155155_elbow.png",
+    "convergence_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_155155_convergence.png",
+    "cluster_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_155155_clusters.png",
+    "connections_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_155155_connections.png"
+  },
+  {
+    "filename": "points_20250412_155238.npy",
+    "optimal_k": 3,
+    "standard_time": 0.12155294418334961,
+    "our_time": 0.010999917984008789,
+    "elbow_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_155238_elbow.png",
+    "convergence_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_155238_convergence.png",
+    "cluster_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_155238_clusters.png",
+    "connections_path": "C:\\Users\\orani\\bilel\\a_miv\\a_miv\\m1s2\\fd\\rapport2\\version2\\repport\\plots\\points_20250412_155238_connections.png"
+  }
+]
